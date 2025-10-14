@@ -11,7 +11,7 @@ pipeline {
         stage('Build Docker Image') {
             steps {
                 script {
-                    docker.build('jenkins-docker-test')
+                    docker.build('jenkins-docker-test-2')
                 }
             }
         }
