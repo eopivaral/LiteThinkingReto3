@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: app
-          image: docker.io/tuusuario/demo-micro:latest
+          image: docker.io/eopivaral/demo-micro:latest
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 8080
